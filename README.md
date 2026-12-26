@@ -19,3 +19,5 @@ This first version is intended for sideloaded testing, not Google Play publicati
 
 ## Build automation
 GitHub Actions builds a debug APK on every push to the main branch. The APK is published as the `VANTA-DUAL-APK` workflow artifact.
+
+Build workflow updated for the hosted Android SDK runner.
